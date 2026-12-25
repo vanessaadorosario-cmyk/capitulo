@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:20:30.758452+00:00",
+  "updated_at": "2026-12-25T15:50:58.872594+00:00",
   "source": "yfinance",
   "variacoes": {},
   "precos": {
@@ -24,12 +24,12 @@
     "MINERIO_SINA": 88.809998,
     "DX": 106.059998,
     "VX": 14.82,
-    "USD/MXN": 19.848,
-    "USD/NOK": 9.9314,
+    "USD/MXN": 19.844,
+    "USD/NOK": 9.9432,
     "USD/NZD": 1.8522,
     "USD/AUD": 1.5324,
-    "USD/KRW": 1338.01001,
-    "USD/CNY": 6.6827,
-    "EUR/BRL": 6.0482
+    "USD/KRW": 1342.170044,
+    "USD/CNY": 6.6703,
+    "EUR/BRL": 6.0431
   }
 }
