@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:58:25.909664+00:00",
+  "updated_at": "2026-12-26T01:01:26.283660+00:00",
   "source": "yfinance",
   "variacoes": {},
   "precos": {
@@ -28,8 +28,8 @@
     "USD/NOK": 9.9432,
     "USD/NZD": 1.8522,
     "USD/AUD": 1.5324,
-    "USD/KRW": 1332.859985,
+    "USD/KRW": 1332.78,
     "USD/CNY": 6.6713,
-    "EUR/BRL": 6.0431
+    "EUR/BRL": 6.0448
   }
 }
