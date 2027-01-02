@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:59:30.664074+00:00",
+  "updated_at": "2027-01-02T00:34:15.105493+00:00",
   "source": "yfinance",
   "variacoes": {},
   "precos": {
@@ -24,12 +24,12 @@
     "MINERIO_SINA": 88.110001,
     "DX": 107.440002,
     "VX": 17.69,
-    "USD/MXN": 20.01889,
+    "USD/MXN": 20.0189,
     "USD/NOK": 10.0373,
     "USD/NZD": 1.8801,
     "USD/AUD": 1.5438,
-    "USD/KRW": 1326.800049,
+    "USD/KRW": 1326.8,
     "USD/CNY": 6.6543,
-    "EUR/BRL": 6.0158
+    "EUR/BRL": 6.0153
   }
 }
